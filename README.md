@@ -1,6 +1,6 @@
 # Quick 100
 
-A small control window for the Icom IC-9700, using CI-V over the network.
+A small control window for the Icom IC-9700, using CI-V over the network. Useful for quickly setting up to do data modes on QO-100.
 
 ## Setup
 
